@@ -1,111 +1,49 @@
-# 👋 Hi, I'm Nurun Nabi P.
+<h1 align="center">Hi, I'm Nurun Nabi Prince 👋</h1>
+<h3 align="center">WordPress & Elementor Pro Developer · I build fast, responsive business websites</h3>
 
-![💻 WordPress & Elementor Developer | Website Designer](https://yt3.googleusercontent.com/XB6xLPz07j0NEXeltSvuT-4_EiHRVmaY923pR_J2VaQI2y8M2hyk2Yp-9tFLtt3BiTiF37WDeBw=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
-
-
----
-#### 💻 WordPress & Elementor Developer | Website Designer
-
-I build modern, responsive, and user-friendly WordPress websites that help businesses establish a strong online presence.
-
-I enjoy turning ideas and designs into clean, functional, and visually appealing websites using WordPress and Elementor.
+<p align="center">
+  <a href="https://www.upwork.com/freelancers/~013503446b244cd9b4"><img src="https://img.shields.io/badge/Hire%20me%20on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
+  <a href="https://github.com/Nurunnabi667/Portfolio"><img src="https://img.shields.io/badge/View-Portfolio-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
+</p>
 
 ---
 
-### 🚀 About Me
+### 🙋 About me
 
-- 👨‍💻 I'm a WordPress & Elementor Developer.
-- 🌐 I specialize in modern and responsive website design.
-- 🎨 I focus on clean layouts and user-friendly experiences.
-- 📱 I build websites that work smoothly across different devices.
-- 💡 I'm continuously improving my development and design skills.
-- 🤝 I'm interested in collaborating on exciting web projects.
+- 🇧🇩 Freelance WordPress designer & developer based in Bangladesh (GMT+6), available for clients in the USA, UK, Australia and worldwide
+- 🛠️ 3+ years of hands-on WordPress experience
+- 🎓 Completed the Professional Web Development Course at Web Origin IT Firm (2024): HTML, CSS and responsive web design
+- 🎯 I help small businesses, startups, real estate companies, restaurants and online stores get a professional website that turns visitors into customers
 
----
+### 💼 Services
 
-### 🛠️ Skills & Technologies
+| Website builds | Store & customization | Care & speed |
+|---|---|---|
+| WordPress design & development | WooCommerce online stores | Speed & performance optimization |
+| Elementor Pro design | Website customization | Troubleshooting & bug fixing |
+| Website redesign | Divi customization | Maintenance & ongoing support |
+| Landing pages | Custom HTML & CSS tweaks | Responsive / mobile fixes |
 
-**CMS & Website Builder**
+### 🧰 Tools I use
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor%20Pro-92003B?style=flat-square&logo=elementor&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![Divi](https://img.shields.io/badge/Divi-7C3AED?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Frontend Technologies**
+### 🌐 Live demo websites
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+| Demo | Link |
+|---|---|
+| e-Markizy | [e-markizy.liveblog365.com](https://e-markizy.liveblog365.com) |
+| e-Markizy (version 2) | [e-markizy1.liveblog365.com](https://e-markizy1.liveblog365.com) |
+| Nomadic Road | [nomadicroad.liveblog365.com](https://nomadicroad.liveblog365.com) |
 
-**Design & Development**
+More designs and case studies are in my **[Portfolio repository](https://github.com/Nurunnabi667/Portfolio)**.
 
-![Responsive Design](https://img.shields.io/badge/Responsive_Web_Design-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)
+### 🤝 Work with me
 
----
-
-### 💼 What I Do
-
-- WordPress Website Design & Development
-- Elementor Website Design
-- Responsive Website Development
-- Business & Corporate Websites
-- Landing Page Design
-- Portfolio & Personal Websites
-- Website Layout Customization
-- HTML & CSS Customization
-
----
-
-### 🎯 My Development Focus
-
-My goal is to create websites that combine:
-
-- Modern and professional design
-- Responsive layouts
-- User-friendly navigation
-- Clean and organized structure
-- Consistent visual experiences
-
----
-
-### 📚 Currently Improving
-
-- Advanced Elementor Design
-- Custom CSS for WordPress
-- WordPress Website Customization
-- Modern Web Design Practices
-
----
-
-### 🤝 Let's Connect
-
-I'm always interested in learning, sharing ideas, and collaborating on web development projects.
-
-**Let's build something great together!**
-
----
-
-⭐ *Thanks for visiting my GitHub profile!*
-
-Skills: WordPress / Elementor / HTML / CSS / PHP
-
-- 🔭 I’m currently working on this page. 
-
-
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Nurunnabi667)  
-
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Nurunnabi667&show_icons=true)  
-
-![GitHub streak stats](https://streak-stats.demolab.com/?user=Nurunnabi667)  
-
-
-
-⭐ *Thanks for visiting my GitHub profile!*
-
-Skills: WordPress / Elementor / HTML / CSS / PHP
-
-- 🔭 I’m currently working on this page. 
-
-
-
-
+Need a new website, a redesign, or help fixing an existing WordPress site?
+👉 **[Send me a message on Upwork](https://www.upwork.com/freelancers/~013503446b244cd9b4)**.
